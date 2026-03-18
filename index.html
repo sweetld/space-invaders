@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Invaders</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">Arcade Defense Protocol</p>
+      <h1>Space Invaders</h1>
+      <p class="subtitle">
+        Hold the line, clear the swarm, and stop the descent before the fleet reaches Earth.
+      </p>
+    </section>
+
+    <section class="cabinet" aria-label="Game cabinet">
+      <header class="hud">
+        <div class="hud-block">
+          <span class="hud-label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="hud-block">
+          <span class="hud-label">Lives</span>
+          <strong id="lives">3</strong>
+        </div>
+        <div class="hud-block">
+          <span class="hud-label">Level</span>
+          <strong id="level">1</strong>
+        </div>
+      </header>
+
+      <div class="screen-wrap">
+        <canvas
+          id="game"
+          width="960"
+          height="640"
+          aria-label="Space Invaders game area"
+        ></canvas>
+        <div class="scanlines" aria-hidden="true"></div>
+      </div>
+
+      <footer class="controls">
+        <span><kbd>A</kbd> / <kbd>D</kbd> move</span>
+        <span><kbd>←</kbd> / <kbd>→</kbd> move</span>
+        <span><kbd>Space</kbd> fire</span>
+        <span><kbd>Enter</kbd> restart</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
